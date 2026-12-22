@@ -5,6 +5,16 @@ Todas las novedades importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/),
 y este proyecto sigue el [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.0.2] - 2026-12-22
+
+### Cambiado
+
+- La interfaz usa la versión estable de Material 3 Expressive (1.5.0) en lugar de una versión preliminar.
+
+### Corregido
+
+- «Acerca de» ya no cierra la app en Android 8.0 y 8.1.
+
 ## [2.0.1] - 2026-10-11
 
 ### Corregido
