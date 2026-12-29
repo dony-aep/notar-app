@@ -40,7 +40,7 @@ Las capturas usan datos de demostración.
 ### Sincronización con Google Drive
 
 - Tus notas se suben a tu Drive como un único archivo cifrado, en una carpeta de la app que no aparece entre tus archivos. Sin tu clave nadie puede abrirlo, tampoco Google.
-- Si usas Notar en dos teléfonos, de cada nota se queda la versión más reciente.
+- Si usas Notar en dos teléfonos, de cada nota se queda la versión más reciente. Si la editaste en los dos antes de sincronizar, la otra versión se conserva como copia en conflicto.
 - La sincronización automática trae lo nuevo al abrir la app y sube cada cambio unos segundos después, también con la app cerrada. Se puede apagar. El botón de cuenta de Inicio avisa cuando hay algo sin subir.
 - Al cerrar sesión, las notas que ya están en Drive se quitan del teléfono y vuelven al entrar otra vez, como en Keep. Las que no se habían subido se quedan.
 

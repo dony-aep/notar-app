@@ -5,6 +5,41 @@ Todas las novedades importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/),
 y este proyecto sigue el [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.1.0] - 2026-12-28
+
+### Añadido
+
+- **Las notas se guardan mientras escribes** y al salir de la app. Antes solo se guardaban al volver atrás.
+- **Copias en conflicto**: si editas la misma nota en dos teléfonos antes de que se sincronicen, se conservan las dos versiones. La más reciente queda en la nota y la otra aparece aparte con «(copia en conflicto)» en el título.
+- Las tarjetas de Inicio muestran el formato de la nota: negrita, cursiva, subrayado, encabezados y listas. Al copiar una nota también se copian las viñetas y los números.
+- La contraseña que muestras se oculta sola a los 30 segundos o al salir de la app.
+
+### Cambiado
+
+- **«Huella para cuentas» no vuelve a pedir la huella durante un minuto** después de confirmarla, salvo que salgas de la app. Antes la pedía cada vez que mostrabas o copiabas un dato.
+- Deshacer retrocede por pausas de escritura, no letra a letra.
+- Las listas numeradas dejan sitio para los números de dos cifras, y los elementos vacíos se conservan.
+- El texto que pegas en una nota libre entra sin el formato de la otra app.
+- Accesibilidad:
+  - Los botones de formato son más grandes y TalkBack dice cuáles están activos.
+  - Los botones activos se distinguen mejor en las notas de color.
+  - La contraseña visible usa una letra en la que no se confunden la l, la I y el 1.
+
+### Corregido
+
+- **Una nota podía aparecer como sincronizada y perder sus últimos cambios.** Ocurría si Android cerraba la app con la nota abierta, si la editabas durante una subida o si otro teléfono tenía el reloj adelantado.
+- Dos teléfonos que sincronizan a la vez ya no pisan lo que sube el otro.
+- La negrita, la cursiva y el subrayado ya no se pierden ni se extienden al resto de la palabra mientras escribes.
+- Al abrir una nota desde la búsqueda, escribir ya no borra la palabra encontrada.
+- Abrir una nota con enlaces ya no la marca como editada.
+- Si el teléfono no puede leer una contraseña guardada, la app lo avisa y la recupera de la copia de Drive. Antes la subía vacía y se perdía también allí.
+
+### Seguridad
+
+- En Android 10 y versiones anteriores, «Huella para cuentas» podía mostrar o copiar la contraseña sin pedir nada.
+- Mientras una contraseña está a la vista no se puede capturar ni grabar la pantalla.
+- La vista previa del portapapeles, en Android 13 y posteriores, ya no enseña la contraseña que copias de una cuenta.
+
 ## [2.0.2] - 2026-12-22
 
 ### Cambiado
