@@ -5,16 +5,17 @@ Notas para Android que se guardan en tu teléfono y, si quieres, en tu Google Dr
 ## Capturas de pantalla
 
 <p align="center">
-  <img src="screenshots/home.png" width="250" alt="Inicio"/>
-  <img src="screenshots/settings.png" width="250" alt="Ajustes"/>
-  <img src="screenshots/backup.png" width="250" alt="Copia cifrada"/>
+  <img src="screenshots/home.png" width="200" alt="Inicio, con notas de texto, una cuenta y un enlace con su portada"/>
+  <img src="screenshots/note.png" width="200" alt="Nota libre con formato y la vista previa de un enlace"/>
+  <img src="screenshots/settings.png" width="200" alt="Ajustes"/>
+  <img src="screenshots/backup.png" width="200" alt="Copia cifrada"/>
 </p>
 
-| Inicio | Ajustes | Copia cifrada |
-|:------:|:-------:|:-------------:|
-| Fijadas arriba, filtros por tipo y vista en dos columnas | La cuenta y su copia arriba, tema y seguridad | Sincronización con Drive, cifrada con tu clave |
+| Inicio | Nota libre | Ajustes | Copia cifrada |
+|:------:|:----------:|:-------:|:-------------:|
+| Fijadas arriba, filtros por tipo y portadas en los enlaces | Texto con formato y la vista previa de sus enlaces | La cuenta y su copia arriba, tema, seguridad y enlaces | Sincronización con Drive, cifrada con tu clave |
 
-Las capturas usan datos de demostración.
+Las capturas usan datos de demostración. Las fotos de los enlaces son de la NASA.
 
 ## Qué hace
 
