@@ -22,14 +22,16 @@ Las capturas usan datos de demostración.
 
 - **Libres.** Texto con negrita, cursiva, subrayado, encabezados y listas con viñetas o numeradas.
 - **Cuentas.** Servicio, correo, usuario y contraseña, cada dato con su botón de copiar. La contraseña se guarda cifrada en el teléfono.
-- **Enlaces.** La dirección con un título y una descripción. Notar carga la vista previa de la página, con su imagen, el icono del sitio y el título, y la guarda para no pedirla otra vez.
+- **Enlaces.** La dirección con un título y una descripción. Notar carga la vista previa de la página, con su imagen, el icono del sitio y el título, y la guarda para no pedirla otra vez. Los enlaces de una nota libre también la muestran. Las imágenes se pueden quitar en Ajustes.
+
+También puedes crear una nota desde otra app: comparte un texto o un enlace y elige Notar.
 
 ### Organizar
 
 - Fija, archiva o manda a la papelera cualquier nota. Ordénalas por fecha o a mano, arrastrando las tarjetas.
 - Selecciona varias notas en Inicio, Archivo o Papelera para fijarlas, archivarlas, restaurarlas o borrarlas de una vez.
 - Dale a cada nota un color, y elige entre una y dos columnas desde la barra de búsqueda.
-- La búsqueda resalta la coincidencia en cada resultado. Dentro de la nota, puedes saltar de una coincidencia a la siguiente.
+- La búsqueda ignora las tildes y resalta la coincidencia en cada resultado. Dentro de la nota, puedes saltar de una coincidencia a la siguiente.
 
 ### Privacidad en el teléfono
 

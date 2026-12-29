@@ -5,6 +5,28 @@ Todas las novedades importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/),
 y este proyecto sigue el [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.2.0] - 2026-12-29
+
+### Añadido
+
+- **Compartir a Notar**: envía un texto o un enlace desde otra app con el menú Compartir de Android. Un enlace solo abre una nota de Enlace; cualquier otro texto, una nota Libre.
+- **Portadas en los enlaces**: las notas de Enlace y los enlaces de una nota Libre muestran la imagen de la página junto a su título. Puedes quitar las imágenes en Ajustes → Enlaces.
+- La vista previa de una nota de Enlace también aparece en el editor, y se puede quitar.
+- La búsqueda encuentra el usuario de las cuentas y la descripción de los enlaces.
+
+### Cambiado
+
+- **La búsqueda ignora las tildes**: «cancion» encuentra «canción».
+- Los enlaces de Instagram, Facebook, Spotify y X muestran los datos de cada publicación, perfil o canción. Antes salía el título genérico del sitio.
+- Deslizar para recargar en Inicio también sincroniza con Drive, si tienes activa la sincronización automática.
+- Las imágenes de los enlaces ocupan como mucho 50 MB en el teléfono y se borran al cerrar sesión.
+- Accesibilidad: TalkBack ofrece la acción de seleccionar en las notas de Inicio.
+
+### Corregido
+
+- Una vista previa que quitabas en una nota nueva volvía a aparecer al salir. Ahora solo vuelve si borras el enlace y lo pones otra vez.
+- Deslizar para recargar sin conexión ya no borra las vistas previas.
+
 ## [2.1.0] - 2026-12-28
 
 ### Añadido
