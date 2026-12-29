@@ -10,6 +10,7 @@ y este proyecto sigue el [Versionado Semántico](https://semver.org/lang/es/).
 ### Añadido
 
 - **Compartir a Notar**: envía un texto o un enlace desde otra app con el menú Compartir de Android. Un enlace solo abre una nota de Enlace; cualquier otro texto, una nota Libre.
+- **Compartir una nota**: envía una nota Libre o de Enlace a otra app desde los tres puntos de la nota. Las cuentas no se pueden compartir, para que la contraseña no salga de Notar como texto normal.
 - **Portadas en los enlaces**: las notas de Enlace y los enlaces de una nota Libre muestran la imagen de la página junto a su título. Puedes quitar las imágenes en Ajustes → Enlaces.
 - La vista previa de una nota de Enlace también aparece en el editor, y se puede quitar.
 - La búsqueda encuentra el usuario de las cuentas y la descripción de los enlaces.

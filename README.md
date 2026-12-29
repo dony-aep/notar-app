@@ -24,7 +24,7 @@ Las capturas usan datos de demostración.
 - **Cuentas.** Servicio, correo, usuario y contraseña, cada dato con su botón de copiar. La contraseña se guarda cifrada en el teléfono.
 - **Enlaces.** La dirección con un título y una descripción. Notar carga la vista previa de la página, con su imagen, el icono del sitio y el título, y la guarda para no pedirla otra vez. Los enlaces de una nota libre también la muestran. Las imágenes se pueden quitar en Ajustes.
 
-También puedes crear una nota desde otra app: comparte un texto o un enlace y elige Notar.
+También puedes crear una nota desde otra app: comparte un texto o un enlace y elige Notar. Las notas libres y los enlaces se pueden enviar a otras apps desde los tres puntos de la nota.
 
 ### Organizar
 
