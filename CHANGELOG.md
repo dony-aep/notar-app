@@ -5,6 +5,13 @@ Todas las novedades importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/),
 y este proyecto sigue el [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.3.0] - 2027-01-01
+
+### Cambiado
+
+- **Iconos nuevos en toda la app**, de la colección Lucide. Su licencia se lee en Acerca de.
+- **Diálogos más claros**: el botón que confirma va relleno, y en rojo si elimina algo. El título es más pequeño y todos los diálogos tienen el mismo diseño.
+
 ## [2.2.0] - 2026-12-29
 
 ### Añadido
